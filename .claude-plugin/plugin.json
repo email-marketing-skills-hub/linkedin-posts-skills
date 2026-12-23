@@ -1,0 +1,26 @@
+{
+  "name": "linkedin-posts-skills",
+  "displayName": "LinkedIn Posts Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "12 LinkedIn organic post skills for editorial planning, thought leadership, tutorials, case studies, launches, carousels, media, polls and analytics. Instruction-only, no built-in network client or telemetry. Your AI host may process inputs remotely; optional authorized tools may send queries or report parameters to providers.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/linkedin-posts-skills",
+  "license": "MIT",
+  "keywords": [
+    "LinkedIn posts",
+    "organic LinkedIn content",
+    "thought leadership",
+    "B2B content marketing",
+    "LinkedIn document post",
+    "LinkedIn poll",
+    "LinkedIn analytics",
+    "post copywriting",
+    "editorial calendar",
+    "agent skills"
+  ]
+}
