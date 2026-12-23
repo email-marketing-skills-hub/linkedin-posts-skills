@@ -2,6 +2,8 @@
 
 **If these skills help your work, please give the repository a star ⭐.**
 
+![LinkedIn Posts Skills cover](assets/cover.png)
+
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
 12 independent LinkedIn organic post skills for founders, creators, marketers and LinkedIn Page teams. Plan evidence-backed editorial themes, write authentic personal posts, teach a practical lesson, present defensible results, announce products, tell team stories respectfully, draft document and visual post companions, review source links, design neutral polls and learn from aggregate post analytics.

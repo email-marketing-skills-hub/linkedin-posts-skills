@@ -22,5 +22,6 @@
     "post copywriting",
     "editorial calendar",
     "agent skills"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }
